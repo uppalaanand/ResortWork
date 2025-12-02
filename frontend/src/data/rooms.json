@@ -1,0 +1,75 @@
+[
+  {
+    "_id": "r1",
+    "name": "Luxury Sea View Suite",
+    "pricePerNight": 450,
+    "maxGuests": 2,
+    "roomSize": "550 sq ft",
+    "description": "Experience the ultimate luxury with panoramic ocean views, a private jacuzzi, and king-sized comfort.",
+    "amenities": ["WiFi", "AC", "Breakfast", "Jacuzzi", "Ocean View", "Mini Bar", "Smart TV"],
+    "images": [
+      "https://images.unsplash.com/photo-1578683010236-d716f9a3f461?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1584132967334-10e028bd69f7?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1560448204-e02f11c3d0e2?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1551882547-ff40c63fe5fa?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "averageRating": 4.9,
+    "reviewCount": 128,
+    "bedType": "King",
+    "isActive": true
+  },
+  {
+    "_id": "r2",
+    "name": "Deluxe Garden Room",
+    "pricePerNight": 250,
+    "maxGuests": 2,
+    "roomSize": "350 sq ft",
+    "description": "A serene escape surrounded by lush tropical gardens. Perfect for couples looking for peace.",
+    "amenities": ["WiFi", "AC", "TV", "Garden View", "Coffee Maker"],
+    "images": [
+      "https://images.unsplash.com/photo-1566665797739-1674de7a421a?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1598928636135-d146006ff4be?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1505693314120-0d443867891c?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "averageRating": 4.7,
+    "reviewCount": 85,
+    "bedType": "Queen",
+    "isActive": true
+  },
+  {
+    "_id": "r3",
+    "name": "Grand Family Villa",
+    "pricePerNight": 800,
+    "maxGuests": 6,
+    "roomSize": "1200 sq ft",
+    "description": "A spacious two-story villa with a private pool, kitchen, and butler service.",
+    "amenities": ["WiFi", "Kitchen", "Private Pool", "Butler", "Parking", "BBQ Grill", "3 Bedrooms"],
+    "images": [
+      "https://images.unsplash.com/photo-1582719478250-c89cae4dc85b?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1600596542815-3ad1972fa338?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1564013799919-ab600027ffc6?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1584622650111-993a426fbf0a?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "averageRating": 5.0,
+    "reviewCount": 42,
+    "bedType": "2 King, 2 Twin",
+    "isActive": true
+  },
+  {
+    "_id": "r4",
+    "name": "Standard Comfort",
+    "pricePerNight": 150,
+    "maxGuests": 2,
+    "roomSize": "280 sq ft",
+    "description": "Modern amenities meets classic comfort. An affordable choice for travelers.",
+    "amenities": ["WiFi", "AC", "TV", "Shower"],
+    "images": [
+      "https://images.unsplash.com/photo-1611892440504-42a792e24d32?auto=format&fit=crop&w=1000&q=80",
+      "https://images.unsplash.com/photo-1590490360182-137d6d3dd830?auto=format&fit=crop&w=1000&q=80"
+    ],
+    "averageRating": 4.5,
+    "reviewCount": 210,
+    "bedType": "Queen",
+    "isActive": true
+  }
+]
