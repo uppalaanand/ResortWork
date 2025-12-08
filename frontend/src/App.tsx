@@ -1,8 +1,9 @@
-import React from "react"
-import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom"
-import Home from "./pages/Home"
-import Footer from "./components/Footer"
-import Navbar from "./components/Navbar"
+import React from "react";
+import { BrowserRouter, Routes, Route, useLocation } from "react-router-dom";
+import Home from "./pages/Home";
+import Footer from "./components/Footer";
+import Navbar from "./components/Navbar";
+import Event from "./pages/Event";
 
 const ScrollToTopHandler = () => {
   const { pathname } = useLocation();
@@ -27,11 +28,11 @@ function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
-
+          <Route path="/Event" element={<Event />} />
         </Routes>
       </Layout>
     </BrowserRouter>
-  )
+  );
 }
 
-export default App
+export default App;
