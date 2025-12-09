@@ -1,11 +1,33 @@
 import React from "react";
+import { useEffect } from "react";
+import "./animation.css"; // keep as-is
 
 function Static() {
+  // --------------------------
+  // ⭐ Manual Animation Control
+  // --------------------------
+  useEffect(() => {
+    const cards = document.querySelectorAll(".service-card");
+
+    const observer = new IntersectionObserver(
+      (entries) => {
+        entries.forEach((entry) => {
+          if (entry.isIntersecting) {
+            entry.target.classList.add("play");
+          }
+        });
+      },
+      { threshold: 0.2 }
+    );
+
+    cards.forEach((card) => observer.observe(card));
+  }, []);
+
   return (
     <div className="pt-24 min-h-screen bg-vp-cream">
       {/* Each section uses an inner constrained card: max-w-5xl to avoid overly wide layout */}
 
-<header className="max-w-5xl mx-auto px-4 mb-8 text-center">
+      <header className="max-w-5xl mx-auto px-4 mb-8 text-center">
         <p className="text-sm uppercase tracking-widest font-bold text-vp-gold">
           Events & Experiences
         </p>
@@ -18,7 +40,7 @@ function Static() {
         </p>
       </header>
       {/* SECTION 1 — Destination Weddings */}
-      <section className="container mx-auto px-4 py-8">
+      <section className="service-card container mx-auto px-4 py-8">
         <div className="max-w-5xl mx-auto bg-white shadow-xl rounded-2xl p-6 flex flex-col md:flex-row items-start gap-6">
           <div className="md:w-5/12 slide-left flex md:justify-start justify-center">
             <img
@@ -56,16 +78,8 @@ function Static() {
       </section>
 
       {/* SECTION 2 — Receptions */}
-      <section className="container mx-auto px-4 py-8">
+      <section className="service-card container mx-auto px-4 py-8">
         <div className="max-w-5xl mx-auto bg-white shadow-xl rounded-2xl p-6 flex flex-col md:flex-row items-start gap-6">
-          <div className="md:w-5/12 slide-left flex md:justify-start justify-center">
-            <img
-              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0"
-              alt="Receptions"
-              className="rounded-2xl shadow-lg object-cover w-[420px] h-[300px] md:w-[420px] md:h-[300px] sm:w-full sm:h-auto"
-            />
-          </div>
-
           <div className="md:w-7/12 slide-right">
             <p className="text-xs uppercase tracking-widest font-bold text-vp-gold">
               CELEBRATE LOVE AMIDST SCENIC BEAUTY..
@@ -86,11 +100,18 @@ function Static() {
               Book Now
             </button>
           </div>
+          <div className="md:w-5/12 slide-left flex md:justify-start justify-center">
+            <img
+              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0"
+              alt="Receptions"
+              className="rounded-2xl shadow-lg object-cover w-[420px] h-[300px] md:w-[420px] md:h-[300px] sm:w-full sm:h-auto"
+            />
+          </div>
         </div>
       </section>
 
       {/* SECTION 3 — Corporate Events */}
-      <section className="container mx-auto px-4 py-8">
+      <section className="service-card container mx-auto px-4 py-8">
         <div className="max-w-5xl mx-auto bg-white shadow-xl rounded-2xl p-6 flex flex-col md:flex-row items-start gap-6">
           <div className="md:w-5/12 slide-left flex md:justify-start justify-center">
             <img
@@ -123,20 +144,10 @@ function Static() {
         </div>
       </section>
 
-      
-
       {/* SECTION 5 — Big Birthday Parties */}
       <section className="container mx-auto px-4 py-8">
         <div className="max-w-5xl mx-auto bg-white shadow-xl rounded-2xl p-6 flex flex-col md:flex-row items-start gap-6">
-          <div className="md:w-5/12 slide-left flex md:justify-start justify-center">
-            <img
-              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0"
-              alt="Big Birthday Parties"
-              className="rounded-2xl shadow-lg object-cover w-[420px] h-[300px] md:w-[420px] md:h-[300px] sm:w-full sm:h-auto"
-            />
-          </div>
-
-          <div className="md:w-7/12 slide-right">
+          <div className="service-card md:w-7/12 slide-right">
             <p className="text-xs uppercase tracking-widest font-bold text-vp-gold">
               CELEBRATE MILESTONES IN ULTIMATE LUXURY
             </p>
@@ -156,10 +167,15 @@ function Static() {
               Book Now
             </button>
           </div>
+          <div className="md:w-5/12 slide-left flex md:justify-start justify-center">
+            <img
+              src="https://images.unsplash.com/photo-1519225421980-715cb0215aed?q=80&w=1170&auto=format&fit=crop&ixlib=rb-4.1.0"
+              alt="Big Birthday Parties"
+              className="rounded-2xl shadow-lg object-cover w-[420px] h-[300px] md:w-[420px] md:h-[300px] sm:w-full sm:h-auto"
+            />
+          </div>
         </div>
       </section>
-
-
 
       {/* SECTION 8 — Final CTA */}
       <section className="container mx-auto px-4 py-8">
@@ -194,11 +210,6 @@ function Static() {
 }
 
 export default Static;
-
-
-
-
-
 
 // export default function EventsGrid() {
 //   const image =
@@ -339,5 +350,3 @@ export default Static;
 //     </section>
 //   );
 // }
-
-
