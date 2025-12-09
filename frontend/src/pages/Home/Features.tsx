@@ -35,7 +35,7 @@ const Features = () => {
     { 
       icon: MapPin, 
       title: "Prime Location", 
-      text: "Located just 10 minutes from Thukkuguda.",
+      text: "Located just 10 minutes from Thukkuguda.\n Located Just 30 minutes from airpost.",
       link: "https://www.google.com/maps/place/Thukkuguda" // Add the Google Maps link here
     }
   ].map((feature, idx) => {
