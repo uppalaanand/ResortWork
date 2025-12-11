@@ -25,7 +25,7 @@ const Navbar = () => {
     { name: 'Home', path: '/' },
     { name: 'Rooms', path: '/rooms' },
     { name: 'Banquets', path: '/banquets' },
-    { name: 'Events', path: '/Event' },
+    { name: 'Events', path: '/event' },
     { name: 'Gallery', path: '/gallery' },
   ];
 

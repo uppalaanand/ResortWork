@@ -4,6 +4,9 @@ import Home from "./pages/Home";
 import Footer from "./components/Footer";
 import Navbar from "./components/Navbar";
 import Event from "./pages/Event";
+import Rooms from "./pages/Rooms";
+import RoomDetails from "./pages/RoomDetails";
+import Booking from "./pages/Booking";
 
 const ScrollToTopHandler = () => {
   const { pathname } = useLocation();
@@ -28,7 +31,10 @@ function App() {
       <Layout>
         <Routes>
           <Route path="/" element={<Home />} />
-          <Route path="/Event" element={<Event />} />
+          <Route path="/event" element={<Event />} />
+          <Route path="/rooms" element={<Rooms />} />
+          <Route path="/rooms/:id" element={<RoomDetails />} />
+          <Route path="/book/:type/:id" element={<Booking />} />
         </Routes>
       </Layout>
     </BrowserRouter>

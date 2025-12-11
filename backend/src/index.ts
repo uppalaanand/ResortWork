@@ -18,6 +18,7 @@ const app = express();
 
 app.use(cors() as any);
 app.use(express.json() as any);
+app.use('/uploads', express.static('uploads'));
 
 app.use('/api/auth', authRoutes);
 app.use('/api/users', userRoutes);
